@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>Aroma Café — Cafeteria Parallax</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress"></div>
+
+<nav>
+  <div class="wrap nav-in">
+    <a class="logo" href="#inicio"><span class="bean"></span><span>Aroma Café<small>Cafeteria artesanal</small></span></a>
+    <div class="nav-links">
+      <a href="#experiencia">A experiência</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#casa">A casa</a>
+      <a href="#pedido">Pedido online</a>
+    </div>
+    <button class="cart-btn" id="cartBtn" type="button">Meu pedido<span class="cart-count" id="cartCount">0</span></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Café especial · Ponta Grossa, PR</span>
+      <h1>O café que você <em>sente</em> antes do primeiro gole.</h1>
+      <p class="lead">Cafeterias não vendem só café — vendem uma sensação. Role a página e veja a xícara ganhar vida: o vapor se move, o leite flui, o gelo cai e os grãos flutuam.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#cardapio">Pedir online</a>
+        <a class="btn ghost" href="#experiencia">Ver a experiência ↓</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>100%</b><span>Arábica especial</span></div>
+        <div><b>18</b><span>Receitas da casa</span></div>
+        <div><b>4,9 ★</b><span>Avaliação dos clientes</span></div>
+      </div>
+    </div>
+    <div class="cup-stage" id="cupStage">
+      <div class="cup-ring r2"></div><div class="cup-ring"></div>
+      <svg class="steam" viewBox="0 0 200 200" aria-hidden="true">
+        <path d="M55 190 C35 145, 75 120, 55 78 C40 45, 68 28, 58 4"/>
+        <path d="M102 195 C82 148, 122 122, 102 80 C87 47, 115 30, 105 4"/>
+        <path d="M148 190 C128 145, 168 120, 148 78 C133 45, 161 28, 151 4"/>
+      </svg>
+      <img class="cup-img" data-depth="14" src="xicara.jpg" alt="Xícara de latte com arte de folha desenhada no leite vaporizado, vista de cima">
+      <div class="float-bean" data-depth="42" style="width:34px;height:47px;top:9%;left:4%"><span class="bean"></span></div>
+      <div class="float-bean" data-depth="60" style="width:24px;height:33px;top:20%;right:1%"><span class="bean"></span></div>
+      <div class="float-bean" data-depth="34" style="width:42px;height:58px;bottom:7%;left:-2%"><span class="bean"></span></div>
+      <div class="float-bean" data-depth="52" style="width:28px;height:39px;bottom:16%;right:4%"><span class="bean"></span></div>
+      <div class="chip" data-depth="26" style="top:6%;right:-2%"><b>Latte art</b>feito na hora, à mão</div>
+      <div class="chip" data-depth="20" style="bottom:4%;right:6%"><b>Torra fresca</b>grãos moídos no pedido</div>
+    </div>
+  </div>
+  <div class="scroll-hint">Role e sinta</div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="mq"></div></div>
+
+<!-- STORY / PARALLAX -->
+<section class="story" id="experiencia">
+  <div class="story-sticky">
+    <div class="wrap story-grid">
+      <div class="story-copy" id="storyCopy">
+       <div class="steps-box">
+        <article class="step on">
+          <div class="num">01 — O VAPOR</div>
+          <h2>O vapor <em>se move</em></h2>
+          <p>Assim que a xícara chega à mesa, o vapor sobe em curvas suaves e carrega o aroma pela casa inteira. É o primeiro convite: respire fundo.</p>
+        </article>
+        <article class="step">
+          <div class="num">02 — O LEITE</div>
+          <h2>O leite entra <em>fluindo</em></h2>
+          <p>Leite vaporizado na textura certa, derramado em fio contínuo. Ele se mistura ao espresso em nuvens cremosas e desenha a arte na superfície.</p>
+        </article>
+        <article class="step">
+          <div class="num">03 — O GELO</div>
+          <h2>Os cubos de gelo <em>caem</em></h2>
+          <p>Para os dias quentes, gelo cristalino mergulha no café gelado com aquele estalo refrescante — e o leite dança entre os cubos.</p>
+        </article>
+        <article class="step">
+          <div class="num">04 — O AÇÚCAR</div>
+          <h2>O açúcar <em>se dissolve</em></h2>
+          <p>Um toque de doçura na medida: o torrão mergulha, se desfaz devagar e adoça sem esconder o sabor do grão especial.</p>
+        </article>
+        <article class="step">
+          <div class="num">05 — OS GRÃOS</div>
+          <h2>Os grãos <em>flutuam</em></h2>
+          <p>Tudo começa neles: grãos arábica selecionados, torrados em pequenos lotes e moídos na hora do seu pedido. Agora é só provar.</p>
+          <p style="margin-top:20px;color:var(--caramel);font-weight:600">Continue rolando e escolha o seu no cardápio ↓</p>
+        </article>
+       </div>
+        <div class="dots" id="dots" role="tablist" aria-label="Etapas da experiência"></div>
+      </div>
+      <div class="stage" id="stage">
+        <div class="stage-glow"></div>
+        <svg class="steam" id="stageSteam" viewBox="0 0 200 200" aria-hidden="true">
+          <path d="M55 190 C35 145, 75 120, 55 78 C40 45, 68 28, 58 4"/>
+          <path d="M102 195 C82 148, 122 122, 102 80 C87 47, 115 30, 105 4"/>
+          <path d="M148 190 C128 145, 168 120, 148 78 C133 45, 161 28, 151 4"/>
+        </svg>
+        <div class="milk" id="milk"></div>
+        <img class="glass" id="stageGlass" src="gelado.jpg" alt="Copo de café gelado com leite fluindo entre cubos de gelo">
+        <div class="ice" data-ice style="left:16%"></div>
+        <div class="ice" data-ice style="left:44%;width:76px;height:76px"></div>
+        <div class="ice" data-ice style="left:70%;width:54px;height:54px"></div>
+        <div class="sugar" id="sugar" style="left:63%"></div>
+        <div class="float-bean" data-sbean style="width:36px;height:50px;left:2%"><span class="bean"></span></div>
+        <div class="float-bean" data-sbean style="width:26px;height:36px;left:88%"><span class="bean"></span></div>
+        <div class="float-bean" data-sbean style="width:44px;height:61px;left:80%"><span class="bean"></span></div>
+        <div class="float-bean" data-sbean style="width:22px;height:31px;left:10%"><span class="bean"></span></div>
+        <div class="float-bean" data-sbean style="width:30px;height:42px;left:94%"><span class="bean"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="block" id="cardapio">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">Cardápio</span>
+        <h2>Feito pra <em>aquecer</em><br>— ou refrescar.</h2>
+      </div>
+      <p>Escolha seus favoritos, monte o pedido e envie pelo WhatsApp. A gente prepara na hora e avisa quando estiver pronto pra retirar.</p>
+    </div>
+    <div class="filters" id="filters">
+      <button type="button" class="on" data-f="todos">Todos</button>
+      <button type="button" data-f="quentes">Quentes</button>
+      <button type="button" data-f="gelados">Gelados</button>
+      <button type="button" data-f="doces">Doces &amp; salgados</button>
+    </div>
+    <div class="menu-grid" id="menuGrid"></div>
+  </div>
+</section>
+
+<!-- HOUSE -->
+<section class="block" id="casa" style="padding-top:20px">
+  <div class="wrap">
+    <div class="exp reveal">
+      <img data-parallax="0.14" src="cafeteria.jpg" alt="Interior aconchegante da cafeteria, com mesas de madeira, plantas e balcão com máquina de espresso">
+      <div class="exp-in">
+        <span class="eyebrow">A casa</span>
+        <h2>Um cantinho pra <em>desacelerar</em></h2>
+        <p>Madeira, plantas, luz quente e cheiro de café passado na hora. Traga o notebook, um livro ou boa companhia — a mesa perto da janela está te esperando.</p>
+        <a class="btn" href="#pedido">Ver horários e endereço</a>
+      </div>
+    </div>
+    <div class="exp-cards">
+      <div class="exp-card reveal">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d19a5b" stroke-width="1.8" stroke-linecap="round"><path d="M4 9h13v6a5 5 0 0 1-5 5h-3a5 5 0 0 1-5-5V9z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3c0 1.2-1 1.6-1 2.8M12 3c0 1.2-1 1.6-1 2.8"/></svg></div>
+        <h3>Torra artesanal</h3>
+        <p>Grãos arábica de pequenos produtores, torrados em lotes semanais e moídos só quando você pede.</p>
+      </div>
+      <div class="exp-card reveal">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d19a5b" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="13" rx="2"/><path d="M2 21h20M9 9l3 3-3 3M13.5 15H17"/></svg></div>
+        <h3>Wi-Fi &amp; tomadas</h3>
+        <p>Internet rápida, tomadas em todas as mesas e aquele silêncio bom pra estudar ou trabalhar sem pressa.</p>
+      </div>
+      <div class="exp-card reveal">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d19a5b" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+        <h3>Pedido antecipado</h3>
+        <p>Monte o pedido aqui no site e envie pelo WhatsApp. Chegando, é só retirar — sem fila, sem espera.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BEANS BAND -->
+<section class="band">
+  <img data-parallax="0.18" src="graos.jpg" alt="Grãos de café torrados em close">
+  <div class="wrap band-in reveal">
+    <span class="eyebrow" style="justify-content:center">Do grão à xícara</span>
+    <h2>“A gente não vende só café. Vende o <em>aconchego</em> antes da visita.”</h2>
+    <p>Cada xícara carrega o cuidado de quem seleciona, torra e prepara. Venha sentir de perto — ou peça agora e a gente leva até você.</p>
+    <a class="btn" href="#pedido">Fazer meu pedido</a>
+  </div>
+</section>
+
+<!-- ORDER -->
+<section class="block" id="pedido">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">Pedido online</span>
+        <h2>Seu café, <em>sem fila</em></h2>
+      </div>
+      <p>Confira os itens, preencha seu nome e envie. O pedido chega prontinho no nosso WhatsApp.</p>
+    </div>
+    <div class="order-grid">
+      <form class="panel reveal" id="orderForm">
+        <h3>Finalizar pedido</h3>
+        <p class="sub">Adicione itens pelo cardápio acima. Você pode ajustar as quantidades aqui.</p>
+        <div class="cart-lines" id="cartLines"></div>
+        <div class="total"><span>Total</span><b id="total">R$ 0,00</b></div>
+        <label for="nome">Seu nome</label>
+        <input id="nome" name="nome" placeholder="Ex.: Jonathan" autocomplete="name" required>
+        <label for="tipo">Como quer receber?</label>
+        <select id="tipo" name="tipo">
+          <option>Retirar na cafeteria</option>
+          <option>Entrega (combinar no WhatsApp)</option>
+          <option>Consumir no local — reservar mesa</option>
+        </select>
+        <label for="obs">Observações (opcional)</label>
+        <textarea id="obs" name="obs" rows="2" placeholder="Ex.: sem açúcar, leite vegetal, ponto do bolo..."></textarea>
+        <button class="btn" type="submit" style="width:100%;margin-top:24px">Enviar pedido pelo WhatsApp</button>
+      </form>
+      <div class="panel reveal">
+        <h3>Horários &amp; endereço</h3>
+        <p class="sub">Passe pra um café ou peça pra retirar. Estamos no centro, pertinho de você.</p>
+        <div class="info-list">
+          <div><span>Segunda a sexta</span><b>7h30 – 19h</b></div>
+          <div><span>Sábado</span><b>8h – 18h</b></div>
+          <div><span>Domingo</span><b>8h – 12h</b></div>
+          <div><span>Endereço</span><b>Rua das Flores, 123 — Centro<br>Ponta Grossa, PR</b></div>
+          <div><span>WhatsApp</span><b>(42) 99999-9999</b></div>
+          <div><span>Instagram</span><b>@aromacafe.pg</b></div>
+        </div>
+        <a class="btn ghost" style="width:100%;margin-top:24px" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Ponta+Grossa+PR+centro">Abrir no Google Maps</a>
+        <p class="sub" style="margin:18px 0 0">Endereço, WhatsApp e preços são de exemplo — troque pelos dados reais da sua cafeteria ao editar o site.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <a class="logo" href="#inicio"><span class="bean"></span><span>Aroma Café<small>Cafeteria artesanal</small></span></a>
+    <p>Site conceito com efeito parallax: vapor, leite, gelo, açúcar e grãos se movem conforme você rola a página. Feito para estudar, adaptar e colocar no portfólio.</p>
+    <a class="btn ghost" href="#inicio">Voltar ao topo ↑</a>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
